@@ -43,7 +43,7 @@ $ - set variable
 * `". if ."` matches any token, if, any token
 * `".+ if .+"` matches one or more of any token, if , and one or more of any token
 * `".* if .*"` matches any number of any token, if , and any number of any token
-* "if|else+" matches if or else for one or more times
-* "if \( .*$1 \)" saves the tokens matched to the .* into variable 1
-* "%1 %2 %3" concatenates the tokens matched with variables 1, 2, and 3 (cannot match with this clause if these variables were not set
-* "if \(? .* \)!" creates a stack and appends to it when a matches to \( happens, and pops when \) matches. \)! will match to the matching token
+* `"if|else+"` matches if or else for one or more times
+* `"if \( .*$1 \)"` saves the tokens matched to the .* into variable 1
+* `"%1 %2 %3"` concatenates the tokens matched with variables 1, 2, and 3 (cannot match with this clause if these variables were not set
+* `"if \(? .* \)!"` creates a stack and appends to it when a matches to \( happens, and pops when \) matches. \)! will match to the matching token
