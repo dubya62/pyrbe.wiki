@@ -1,10 +1,10 @@
 # Usage
 python3 rbe_insert.py <c_source_file> <ir_file> <rule_database_file> <insert_line>
 
-<c_source_file -> C code 
-<ir_file> -> file that contains all of the IR tokens that have been through the compiler 
-<rule_database_file> -> rule database file that contains the performance metrics 
-<insert_line> -> line number to insert into the rule database 
+1. <c_source_file -> C code 
+1. <ir_file> -> file that contains all of the IR tokens that have been through the compiler 
+1. <rule_database_file> -> rule database file that contains the performance metrics 
+1. <insert_line> -> line number to insert into the rule database 
 
 # Data Flow 
 Website -> Compiler -> IR tokens -> rbe_insert.py -> rule database (IR) -> Optimized -> decompile -> C source code
