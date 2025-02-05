@@ -11,7 +11,7 @@ Arguments
 Website -> Compiler -> IR tokens -> rbe_insert.py -> rule database (IR) -> Optimized -> decompile -> C source code
 
 # How it works 
-The script is going to be running on the backend, on a Linux system since the primary tool to measure and extract performance metrics uses the built-in command "perf stat" with this script. When the user submits a solution through the website on the frontend, it will go through the compiler and get converted to the list of IR tokens. The list of IR tokens file will be used in the rbe_insert.py script will extract the performance metrics from the perf stat command with 
+The script is going to be running on the backend, on a Linux system since the primary tool to measure and extract performance metrics uses the built-in command "perf stat" with this script. When the user submits a solution in C through the website on the frontend, it will go through the compiler and get converted to the list of IR tokens. The list of IR tokens file will be used in the rbe_insert.py script where it will extract the performance metrics from the perf stat command extract "Total Time" and "Cycles" from the perf stat command. The two extracted will be inserted into the rule database file for the optimizer to use to optimize the submitted C code. 
 
 # Breakdown 
 Given the following files: 
