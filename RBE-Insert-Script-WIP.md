@@ -8,5 +8,5 @@ Given the following files:
 - filename of rule database 
 - line number to insert on 
 
-The script is meant to run on a Linux system since the primary tool to measure and extract performance metrics uses the built-in command "perf stat" with this script. The 
+The script is meant to run on a Linux system since the primary tool to measure and extract performance metrics uses the built-in command "perf stat" with this script. This will be running on the backend 
 
