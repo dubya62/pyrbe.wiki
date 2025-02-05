@@ -9,6 +9,9 @@ python3 rbe_insert.py <c_source_file> <ir_file> <rule_database_file> <insert_lin
 # Data Flow 
 Website -> Compiler -> IR tokens -> rbe_insert.py -> rule database (IR) -> Optimized -> decompile -> C source code
 
+# How it works 
+The script is going to be running on the backend, on a Linux system since the primary tool to measure and extract performance metrics uses the built-in command "perf stat" with this script. When the user submits a solution through the website on the frontend, it will go through the compiler and get converted to the list of IR tokens. The list of IR tokens file will be used in the rbe_insert.py script will extract the performance metrics from the perf stat command with 
+
 # Breakdown 
 Given the following files: 
 - filename of C source code 
@@ -25,6 +28,4 @@ Given the following files:
 
 After inserting "elif" on line 1 of the rule database file with metrics 20 and 13 it would look like this: 
 "elif":20:13 eq "else if":1:2 eq "else { if }":3:4
-
-The script is going to be running on the backend, on a Linux system since the primary tool to measure and extract performance metrics uses the built-in command "perf stat" with this script. When the user submits a solution through the website on the frontend, it will go through the compiler and get converted to the list of IR tokens. The list of IR file will be used in the rbe_insert.py script will extract the performance metrics from the perf stat command with 
 
