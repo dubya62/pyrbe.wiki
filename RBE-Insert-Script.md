@@ -29,6 +29,7 @@ The rule database would contain rules extracted from the "perf stat" command to 
 This is what the rules inside the rule database would look like: 
 - "else if":1:2 eq "else { if }":3:4 
 
+If a better metrics is found, it get inserted on line 1 or in front of the previous metrics. 
 After inserting "elif" on line 1 of the rule database file with metrics 20 and 13 it would look like this: 
 - "elif":20:13 eq "else if":1:2 eq "else { if }":3:4
 
