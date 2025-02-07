@@ -2,7 +2,7 @@
 The script is going to be running on the backend, on a Linux system since the primary tool to measure and extract performance metrics uses the built-in command "perf stat" with this script. When the user submits a solution in C through the website on the frontend, it will go through the compiler and get converted to the list of IR tokens. The IR tokens will be stored in a file and will be used in the rbe_insert.py script which will extract the performance metrics of "Total Time" and "Cycles" from the "perf stat" command as a result. The two extracted metrics will be inserted into the rule database file for the optimizer to use to optimize the user-submitted C code to output a better version of it. 
 
 # Usage
-python3 rbe_insert.py <c_source_file> <ir_file> <rule_database_file> <insert_line>
+`python3 rbe_insert.py <c_source_file> <ir_file> <rule_database_file> <insert_line>`
 
 Arguments 
 - <c_source_file -> C code 
